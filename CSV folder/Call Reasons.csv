@@ -1,0 +1,7 @@
+PCR ID,PCR,Description
+PCR-11,Account & Billing Enquiries,"Account changes, payments, and general billing questions"
+PCR-89,Service Interruption (Outage),Unplanned loss of service
+PCR-12,Sales & Sign-up,Starting new service and/or new customer sign-up
+PCR-50,General Inquiry,"General and/or ""Other"" inquiries"
+PCR-81,Equipment or Service Fault,"Possible malfunction with the physical product (modem, router) or the service"
+PCR-77,Technical Support,Support/troubleshooting
